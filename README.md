@@ -9,7 +9,8 @@ A Python chatbot script built while following along the course "Create Your Own 
 - `transformers`
 
 ```bash
-pip install torch transformers 
+pip install torch transformers
+```
 
 ## Note
 
