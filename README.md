@@ -15,4 +15,5 @@ pip install torch transformers
 ## Note
 
 - User may experience stuttering outputs if the initial input is short, due to the use of Blenderbot. Example: Hi. Recommend starting with longer inputs. Example: How is everything going today?
+- This chatbot is capable of short basic conversations, built for a question input and an appropriate output only.
 
